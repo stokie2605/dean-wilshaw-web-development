@@ -80,7 +80,7 @@ const DEMOS: DemoEntry[] = [
   {
     id: 'norden',
     builtFor: 'For a family flooring business that wants more home measure bookings.',
-    features: ['Free quote form that comes straight to the phone', 'WhatsApp and call buttons always on screen', 'Real reviews and a gallery of 42 job photos'],
+    features: ['Free quote form that comes straight to the phone', 'WhatsApp and call buttons always on screen', 'Real reviews and a gallery of real jobs'],
     tab: 'Norden',
     name: 'Norden Carpets & Flooring',
     text: 'Carpets and flooring business in Rochdale. A live client website.',
