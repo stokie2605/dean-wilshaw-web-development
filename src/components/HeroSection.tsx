@@ -94,7 +94,7 @@ export const HeroSection: React.FC = () => (
         </h1>
 
         <p className="text-base sm:text-lg text-slate-600 dark:text-zinc-400 leading-relaxed max-w-2xl">
-          I build fast websites, event screens and simple web tools. You tell me what you need, and I build it so it runs properly on phones, tablets and desktops. You deal with me directly from start to finish.
+          I build fixed price websites for trades and small businesses, plus event screens and simple web tools. Every website comes with a quote form that sends new enquiries straight to your WhatsApp or email, and the site is yours. Need more than that? Tell me what you need and I'll build it. You deal with me directly from start to finish.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">

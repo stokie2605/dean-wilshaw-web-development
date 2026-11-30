@@ -39,7 +39,7 @@ export default function App() {
   const [closingButtonsInView, setClosingButtonsInView] = useState(false);
 
   useEffect(() => {
-    document.title = 'Design Systems Web: Websites, Web Tools & a Free Speed Check';
+    document.title = 'Web Designer near Stoke-on-Trent, Cheshire | Design Systems Web';
     document
       .querySelector('link[rel="canonical"]')
       ?.setAttribute('href', 'https://www.designsystemsweb.co.uk/');
