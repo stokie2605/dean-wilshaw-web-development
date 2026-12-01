@@ -17,7 +17,7 @@ const DELIVERABLES: Deliverable[] = [
   { title: 'Free Website Health Check', text: 'Test your website speed and see what is slowing it down on phones.', href: '/check' },
   { title: 'Mobile Speed Boost', text: 'I speed up slow websites so they load faster on phones.' },
   { title: 'Instant Lead Alerts', text: 'I connect your site to your phone so quote requests reach you straight away by WhatsApp or email.' },
-  { title: 'Website Care (Optional)', text: 'I offer an optional monthly plan to handle your hosting and security updates so you can get on with your work.' },
+  { title: 'Website Care (Optional)', text: 'A monthly plan for when you need a change, like a new photo or updated text, plus small fixes to keep the site working.' },
   { title: 'Quote Forms & Screens', text: 'Need more than a standard page? I build quote forms, simple web tools and event screens.' },
 ];
 
