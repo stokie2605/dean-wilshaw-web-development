@@ -184,7 +184,16 @@ export const QuoteForm: React.FC<QuoteFormProps> = ({ isOpen, onClose, onOpenWha
             </button>
             <div className="text-center pt-2 space-y-1.5">
               <p className="text-[11px] text-slate-500 dark:text-slate-500">
-                Your details go straight to Dean and are only used to reply to you.
+                Your details go straight to Dean and are only used to reply to you. Read the{' '}
+                <a
+                  href="/privacy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-slate-700 dark:hover:text-zinc-300 transition-colors"
+                >
+                  Privacy policy
+                </a>
+                .
               </p>
             </div>
           </form>
