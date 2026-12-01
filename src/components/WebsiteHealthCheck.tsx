@@ -630,6 +630,18 @@ export const WebsiteHealthCheck: React.FC<WebsiteHealthCheckProps> = ({ standalo
                       <span>{emailSending ? 'Sending...' : 'Send'}</span>
                     </button>
                   </div>
+                  <p className="text-[11px] text-slate-500 dark:text-slate-500">
+                    This sends the report to you and a copy (with your email and website) to Dean. No marketing emails. Read the{' '}
+                    <a
+                      href="/privacy"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline hover:text-slate-700 dark:hover:text-zinc-300 transition-colors"
+                    >
+                      Privacy policy
+                    </a>
+                    .
+                  </p>
                   {emailError && (
                     <p role="alert" className="text-xs font-semibold text-[#D90429] dark:text-red-400">
                       {emailError}
