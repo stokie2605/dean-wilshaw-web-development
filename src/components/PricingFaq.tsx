@@ -16,7 +16,7 @@ const FAQ_ITEMS = [
   },
   {
     question: 'Do I need to buy hosting or a domain first?',
-    answer: 'No. I set up the domain, hosting and security for you.',
+    answer: "No. I set up the domain and hosting for you, and they're yours once the site is finished.",
   },
   {
     question: 'Can you build custom tools?',

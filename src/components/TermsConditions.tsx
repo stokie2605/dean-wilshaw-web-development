@@ -26,7 +26,7 @@ export const TermsConditions: React.FC<TermsProps> = ({ onBack }) => {
       {/* Content */}
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <h1 className="font-geist font-bold text-3xl sm:text-4xl text-slate-900 dark:text-white mb-2">Terms and Conditions</h1>
-        <p className="text-slate-500 dark:text-zinc-400 text-sm mb-8">Last updated: September 2026. These terms apply to all web development work carried out by Dean Wilshaw (sole trader).</p>
+        <p className="text-slate-500 dark:text-zinc-400 text-sm mb-8">Last updated: 1 December 2026. These terms apply to all web development work carried out by Dean Wilshaw (sole trader).</p>
 
         <div className="space-y-8 text-slate-700 dark:text-zinc-300 leading-relaxed">
 
@@ -72,7 +72,7 @@ export const TermsConditions: React.FC<TermsProps> = ({ onBack }) => {
 
           <section>
             <h2 className="font-geist font-bold text-lg text-slate-900 dark:text-white mb-3">7. Hosting and Domain</h2>
-            <p>Unless otherwise agreed, hosting and domain registration are the Client's responsibility. I am happy to advise on suitable providers. I am not liable for any downtime, data loss, or issues caused by third party hosting or domain providers.</p>
+            <p>I set up your hosting and domain. Once the work is finished, I move them into your own accounts, so you own them. I am happy to advise on suitable providers. I am not liable for any downtime, data loss, or issues caused by third party hosting or domain providers.</p>
           </section>
 
           <section>
@@ -90,7 +90,7 @@ export const TermsConditions: React.FC<TermsProps> = ({ onBack }) => {
 
           <section>
             <h2 className="font-geist font-bold text-lg text-slate-900 dark:text-white mb-3">10. Monthly Care Plan</h2>
-            <p className="mb-2">The Monthly Care Plan is optional. Clients can choose to add it at any time. It runs monthly with no minimum term, can be cancelled with <strong>30 days' written notice</strong>, and covers minor content updates and priority support only.</p>
+            <p className="mb-2">The Monthly Care Plan is optional. Clients can add it at any time. It runs monthly with no minimum term and can be cancelled at any time. It covers small changes, like a new photo or updated text, and small fixes to keep the site working, up to 30 minutes of work a month.</p>
             <p>The care plan does not include new features, redesigns, or significant new development work.</p>
           </section>
 
