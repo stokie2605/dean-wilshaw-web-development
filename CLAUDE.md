@@ -17,7 +17,7 @@ The website for Design Systems Web at designsystemsweb.co.uk. It is for trades a
 ## Current State
 
 <!-- The Full Loop updates this block at the end of every session. -->
-- Last session (2026-12-02): moved repo rules to Phil's CLAUDE.md layout across AGENTS.md, CLAUDE.md and GEMINI.md (`feat/claude-md-layout`)
+- Last session (2026-12-03): retired `.agents/rules/design_systems_web.md` into `.agents/rules-archive/` and moved the business name rule into CLAUDE.md Locked Decisions (`feat/retire-brand-rule`)
 - Working now: live at designsystemsweb.co.uk from `main`: the one page site, the Website Health Check on the home page and at `/check`, the quote form that emails through Resend with a `DSW` reference, and the `/privacy` and `/terms` pages
 - Next up: no build task set. The next one arrives as a TASK BRIEF at `/full-loop`
 
@@ -28,13 +28,14 @@ The website for Design Systems Web at designsystemsweb.co.uk. It is for trades a
 - Vercel production secrets (`RESEND_API_KEY`, `PSI_API_KEY`): they live only in Vercel
 - `main` directly: every change goes through a short lived branch and a pull request
 - Live DNS records on Namecheap: they run the live site and business email, and only Dean changes them
-- `.agents/rules/design_systems_web.md`: left as it is until Dean decides its wording in a separate task
+- `.agents/rules-archive/`: retired rule files kept for the record. Never restore or edit one without Dean's approval
 
 ## Locked Decisions
 
 <!-- Choices already committed to. architecture-brief and council-tech check against
      these. Reopening one is a deliberate act, not a side effect. -->
 - Hosting: Vercel project `dean-wilshaw-web-development`, built with `vite build` to `dist`
+- Business name: always Design Systems Web (DSW). Never "Dean Wilshaw Web Development" or "Dean Wilshaw Web Studio". The GitHub repo and Vercel project keep their existing names (moved from the retired brand rule file, 2026-12-03)
 - Git: GitHub Flow from `main`: short lived `feat/<task-name>` branches, squash merged through a pull request, then deleted (Dean's global rules, 2026-12-02)
 - Stack: the stack listed above. It matches Dean's default stack, and changing any part of it is a new decision for Dean
 - Email and DNS: all site emails send from `dean@designsystemsweb.co.uk` with reply-to headers and colon subjects. DNS stays on Namecheap BasicDNS with ImprovMX forwarding and Resend sending records
