@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, Check, Copy } from 'lucide-react';
 
 interface PrivacyProps {
@@ -7,19 +7,19 @@ interface PrivacyProps {
 
 export const PrivacyPolicy: React.FC<PrivacyProps> = ({ onBack }) => {
   const [copied, setCopied] = useState(false);
+  const resetTimer = useRef<number | undefined>(undefined);
 
-  const handleEmailClick = (e: React.MouseEvent) => {
-    e.preventDefault();
-    if (navigator.clipboard) {
-      navigator.clipboard.writeText('dean.wilshaw.web@gmail.com');
+  useEffect(() => () => window.clearTimeout(resetTimer.current), []);
+
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText('dean.wilshaw.web@gmail.com');
+      setCopied(true);
+      window.clearTimeout(resetTimer.current);
+      resetTimer.current = window.setTimeout(() => setCopied(false), 3000);
+    } catch {
+      setCopied(false);
     }
-    setCopied(true);
-    setTimeout(() => setCopied(false), 3000);
-    window.open(
-      'https://mail.google.com/mail/?view=cm&fs=1&to=dean.wilshaw.web@gmail.com',
-      '_blank',
-      'noopener,noreferrer'
-    );
   };
 
   return (
@@ -63,28 +63,22 @@ export const PrivacyPolicy: React.FC<PrivacyProps> = ({ onBack }) => {
                 <span>Email:</span>
                 <a
                   href="mailto:dean.wilshaw.web@gmail.com"
-                  onClick={handleEmailClick}
                   className="text-[#D90429] hover:underline"
-                  title="Click to copy address and open Gmail"
                 >
                   dean.wilshaw.web@gmail.com
                 </a>
-                {copied ? (
-                  <span className="inline-flex items-center gap-1 text-[11px] font-mono font-semibold px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 border border-emerald-300 dark:border-emerald-800">
-                    <Check className="w-3 h-3" />
-                    Copied!
-                  </span>
-                ) : (
-                  <button
-                    type="button"
-                    onClick={handleEmailClick}
-                    className="inline-flex items-center gap-1 text-[11px] font-mono text-slate-500 hover:text-slate-800 dark:text-zinc-400 dark:hover:text-zinc-200 px-2 py-0.5 rounded border border-slate-200 dark:border-zinc-800 hover:bg-slate-200 dark:hover:bg-zinc-800 transition-colors"
-                    title="Copy email to clipboard and open Gmail"
-                  >
-                    <Copy className="w-3 h-3" />
-                    <span>Copy</span>
-                  </button>
-                )}
+                <button
+                  type="button"
+                  onClick={handleCopyEmail}
+                  aria-label="Copy email address dean.wilshaw.web@gmail.com"
+                  className="inline-flex items-center gap-1 text-[11px] font-mono text-slate-500 hover:text-slate-800 dark:text-zinc-400 dark:hover:text-zinc-200 px-2 py-0.5 rounded border border-slate-200 dark:border-zinc-800 hover:bg-slate-200 dark:hover:bg-zinc-800 transition-colors"
+                >
+                  {copied ? <Check className="w-3 h-3" aria-hidden="true" /> : <Copy className="w-3 h-3" aria-hidden="true" />}
+                  <span>{copied ? 'Copied' : 'Copy'}</span>
+                </button>
+                <span role="status" aria-live="polite" className="sr-only">
+                  {copied ? 'Email address copied' : ''}
+                </span>
               </span><br />
               Phone: <a href="tel:07348733365" className="text-[#D90429] hover:underline">07348 733365</a>
             </p>
@@ -354,9 +348,7 @@ export const PrivacyPolicy: React.FC<PrivacyProps> = ({ onBack }) => {
               To use any of these rights, email{' '}
               <a
                 href="mailto:dean.wilshaw.web@gmail.com"
-                onClick={handleEmailClick}
                 className="text-[#D90429] hover:underline"
-                title="Click to copy address and open Gmail"
               >
                 dean.wilshaw.web@gmail.com
               </a>{' '}
