@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Sun, Moon } from 'lucide-react';
+import { LogoMark } from './LogoMark';
 
 interface HeaderProps {
   onOpenQuote: () => void;
@@ -36,13 +37,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenQuote, hideQuote = false }
 
         {/* Brand Logo & Name */}
         <Link to="/" className="flex items-center gap-3 group shrink-0 min-h-[48px]">
-          <img
-            src="/logo.jpg"
-            alt="DSW Atom Logo"
-            width={40}
-            height={40}
-            className="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-contain drop-shadow-[0_0_8px_rgba(217,4,41,0.5)] transition-transform group-hover:scale-105"
-          />
+          <LogoMark className="w-9 h-9 sm:w-10 sm:h-10 text-slate-900 dark:text-white transition-transform group-hover:scale-105" />
           <div className="flex flex-col justify-center mt-0.5">
             <span className="font-geist font-bold text-sm sm:text-lg text-slate-900 dark:text-zinc-100 tracking-tight group-hover:text-[#D90429] dark:group-hover:text-[#D90429] transition-colors leading-none">
               Design Systems Web
