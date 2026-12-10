@@ -17,9 +17,9 @@ The website for Design Systems Web at designsystemsweb.co.uk. It is for trades a
 ## Current State
 
 <!-- The Full Loop updates this block at the end of every session. -->
-- Last session (2026-12-03): corrected the Vercel project name in CLAUDE.md Locked Decisions to `design-systems-web` (`feat/fix-vercel-project-name`)
+- Last session (2026-12-10): replaced the neon atom logo with the flat modular D mark on `public/og-image.png` and `public/og-check.png`, updated `scripts/generate-og-image.js` with the red glow removed, and bumped `?v=2026b` to `?v=2026c` across `index.html`, `check.html`, `privacy.html` and `terms.html` (`feat/share-image-logo-swap`)
 - Working now: live at designsystemsweb.co.uk from `main`: the one page site, the Website Health Check on the home page and at `/check`, the quote form that emails through Resend with a `DSW` reference, and the `/privacy` and `/terms` pages
-- Next up: no build task set. The next one arrives as a TASK BRIEF at `/full-loop`
+- Next up: bridge review on `feat/share-image-logo-swap`, then pull request, squash merge and live WhatsApp link preview check
 
 ## Do NOT Touch
 
@@ -59,6 +59,6 @@ The website for Design Systems Web at designsystemsweb.co.uk. It is for trades a
 ## Security
 
 <!-- Written by /security-scan. Never put actual secrets or key values here. -->
-Last scanned: 2026-12-02
+Last scanned: 2026-12-10
 Results: .env tracking PASS; secrets in code PASS; .gitignore PASS; gitleaks PASS
 Open issues: None
