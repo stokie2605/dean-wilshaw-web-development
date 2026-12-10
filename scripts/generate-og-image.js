@@ -1,5 +1,5 @@
-// Renders the social share image (public/og-image.png) used by the Open Graph and Twitter tags.
-// Only confirmed facts go on this image. Run with: node scripts/generate-og-image.js
+// Renders the social share images (public/og-image.png and public/og-check.png) used by the Open Graph and Twitter tags.
+// Only confirmed facts go on these images. Run with: node scripts/generate-og-image.js
 import sharp from 'sharp';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -17,15 +17,7 @@ const FONT = "'Segoe UI', 'Helvetica Neue', Arial, sans-serif";
 
 const background = `
 <svg width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <radialGradient id="glow" cx="82%" cy="50%" r="45%">
-      <stop offset="0%" stop-color="#D90429" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#D90429" stop-opacity="0" />
-    </radialGradient>
-  </defs>
-
   <rect width="${WIDTH}" height="${HEIGHT}" fill="#040507" />
-  <rect width="${WIDTH}" height="${HEIGHT}" fill="url(#glow)" />
 
   <g opacity="0.05" stroke="#ffffff" stroke-width="1">
     ${Array.from({ length: 13 }, (_, i) => `<line x1="${i * 100}" y1="0" x2="${i * 100}" y2="${HEIGHT}" />`).join('')}
@@ -42,15 +34,9 @@ const background = `
   <text x="286" y="480" text-anchor="middle" font-family="${FONT}" font-size="24" font-weight="600" fill="#e4e4e7">Stoke on Trent and Cheshire</text>
 </svg>`;
 
-// Crop the square logo to a circle so its dark corners disappear into the background.
-const circleMask = Buffer.from(
-  `<svg width="${LOGO_SIZE}" height="${LOGO_SIZE}"><circle cx="${LOGO_SIZE / 2}" cy="${LOGO_SIZE / 2}" r="${LOGO_SIZE / 2 - 4}" fill="#fff" /></svg>`
-);
-
 async function generate() {
-  const logo = await sharp(path.join(root, 'public/logo.jpg'))
+  const logo = await sharp(path.join(root, 'public/dsw-logo.svg'), { density: 300 })
     .resize(LOGO_SIZE, LOGO_SIZE)
-    .composite([{ input: circleMask, blend: 'dest-in' }])
     .png()
     .toBuffer();
 
@@ -65,15 +51,7 @@ async function generate() {
 
   const checkBackground = `
 <svg width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <radialGradient id="glow" cx="82%" cy="50%" r="45%">
-      <stop offset="0%" stop-color="#D90429" stop-opacity="0.32" />
-      <stop offset="100%" stop-color="#D90429" stop-opacity="0" />
-    </radialGradient>
-  </defs>
-
   <rect width="${WIDTH}" height="${HEIGHT}" fill="#040507" />
-  <rect width="${WIDTH}" height="${HEIGHT}" fill="url(#glow)" />
 
   <g opacity="0.05" stroke="#ffffff" stroke-width="1">
     ${Array.from({ length: 13 }, (_, i) => `<line x1="${i * 100}" y1="0" x2="${i * 100}" y2="${HEIGHT}" />`).join('')}
