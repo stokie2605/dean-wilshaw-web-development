@@ -17,9 +17,9 @@ The website for Design Systems Web at designsystemsweb.co.uk. It is for trades a
 ## Current State
 
 <!-- The Full Loop updates this block at the end of every session. -->
-- Last session (2026-12-10): replaced the neon atom logo with the flat modular D mark on `public/og-image.png` and `public/og-check.png`, updated `scripts/generate-og-image.js` with the red glow removed, and bumped `?v=2026b` to `?v=2026c` across `index.html`, `check.html`, `privacy.html` and `terms.html` (`feat/share-image-logo-swap`)
+- Last session (2026-12-10): replaced the neon atom logo with the flat modular D mark on `public/og-image.png` and `public/og-check.png`, updated `scripts/generate-og-image.js` with the red glow removed, and bumped `?v=2026b` to `?v=2026c` across `index.html`, `check.html`, `privacy.html` and `terms.html`. PR #29 squash merged to `main` at `0981ae0`, and the live WhatsApp link previews show the D mark
 - Working now: live at designsystemsweb.co.uk from `main`: the one page site, the Website Health Check on the home page and at `/check`, the quote form that emails through Resend with a `DSW` reference, and the `/privacy` and `/terms` pages
-- Next up: bridge review on `feat/share-image-logo-swap`, then pull request, squash merge and live WhatsApp link preview check
+- Next up: no code task open (2026-12-12)
 
 ## Do NOT Touch
 
