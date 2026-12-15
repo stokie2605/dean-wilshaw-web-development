@@ -17,9 +17,9 @@ The website for Design Systems Web at designsystemsweb.co.uk. It is for trades a
 ## Current State
 
 <!-- The Full Loop updates this block at the end of every session. -->
-- Last session (2026-12-10): replaced the neon atom logo with the flat modular D mark on `public/og-image.png` and `public/og-check.png`, updated `scripts/generate-og-image.js` with the red glow removed, and bumped `?v=2026b` to `?v=2026c` across `index.html`, `check.html`, `privacy.html` and `terms.html`. PR #29 squash merged to `main` at `0981ae0`, and the live WhatsApp link previews show the D mark
+- Last session (2026-12-15): updated `/terms` in `src/components/TermsConditions.tsx` on branch `feat/payment-terms-update` with the 15 December 2026 date, staged payment terms (first payment to start, final payment on final approval cleared before go-live and handover, 7 working days preview approval, 7 day bank transfer invoices, pause on missed stage payment, no payment plans, separate written price for out-of-scope work), and updated cancellation wording using "first payment" instead of "deposit". Left Sections 7 and 10 untouched. Confirmed `src/components/HomeSections.tsx` needed no change.
 - Working now: live at designsystemsweb.co.uk from `main`: the one page site, the Website Health Check on the home page and at `/check`, the quote form that emails through Resend with a `DSW` reference, and the `/privacy` and `/terms` pages
-- Next up: no code task open (2026-12-12)
+- Next up: Vercel preview check on `feat/payment-terms-update`, Claude `/bridge-review` verdict, and PR merge if Ship
 
 ## Do NOT Touch
 
@@ -59,6 +59,6 @@ The website for Design Systems Web at designsystemsweb.co.uk. It is for trades a
 ## Security
 
 <!-- Written by /security-scan. Never put actual secrets or key values here. -->
-Last scanned: 2026-12-10
+Last scanned: 2026-12-15
 Results: .env tracking PASS; secrets in code PASS; .gitignore PASS; gitleaks PASS
 Open issues: None
