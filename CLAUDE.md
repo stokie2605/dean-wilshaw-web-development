@@ -17,9 +17,9 @@ The website for Design Systems Web at designsystemsweb.co.uk. It is for trades a
 ## Current State
 
 <!-- The Full Loop updates this block at the end of every session. -->
-- Last session (2026-12-15): updated `/terms` in `src/components/TermsConditions.tsx` on branch `feat/payment-terms-update` with the 15 December 2026 date, staged payment terms (first payment to start, final payment on final approval cleared before go-live and handover, 7 working days preview approval, 7 day bank transfer invoices, pause on missed stage payment, no payment plans, separate written price for out-of-scope work), and updated cancellation wording using "first payment" instead of "deposit". Left Sections 7 and 10 untouched. Confirmed `src/components/HomeSections.tsx` needed no change.
+- Last session (2026-12-15): PR #32 squash merged into `main` (`ff98397`). The new `/terms` wording is live: 15 December 2026 date, staged payment terms, and cancellation wording using "first payment" instead of "deposit". A Playwright check on 15 December confirmed `/`, `/check`, `/privacy` and `/terms` all load, carry no noindex, have self-referencing canonicals, and that "50%" no longer appears on `/terms`. The Antigravity weekly check now also reports the `/terms` date and flags "50%".
 - Working now: live at designsystemsweb.co.uk from `main`: the one page site, the Website Health Check on the home page and at `/check`, the quote form that emails through Resend with a `DSW` reference, and the `/privacy` and `/terms` pages
-- Next up: Vercel preview check on `feat/payment-terms-update`, Claude `/bridge-review` verdict, and PR merge if Ship
+- Next up: not decided yet, Dean picks the next task
 
 ## Do NOT Touch
 
