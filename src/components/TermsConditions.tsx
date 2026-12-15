@@ -26,7 +26,7 @@ export const TermsConditions: React.FC<TermsProps> = ({ onBack }) => {
       {/* Content */}
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <h1 className="font-geist font-bold text-3xl sm:text-4xl text-slate-900 dark:text-white mb-2">Terms and Conditions</h1>
-        <p className="text-slate-500 dark:text-zinc-400 text-sm mb-8">Last updated: 1 December 2026. These terms apply to all web development work carried out by Dean Wilshaw (sole trader).</p>
+        <p className="text-slate-500 dark:text-zinc-400 text-sm mb-8">Last updated: 15 December 2026. These terms apply to all web development work carried out by Dean Wilshaw (sole trader).</p>
 
         <div className="space-y-8 text-slate-700 dark:text-zinc-300 leading-relaxed">
 
@@ -37,17 +37,19 @@ export const TermsConditions: React.FC<TermsProps> = ({ onBack }) => {
 
           <section>
             <h2 className="font-geist font-bold text-lg text-slate-900 dark:text-white mb-3">2. Quotes and Project Scope</h2>
-            <p className="mb-2">All quotes are provided based on the information supplied by the Client at the time of enquiry. A quote is valid for 30 days from issue. Work begins only once both parties have agreed the scope in writing (email or WhatsApp is sufficient) and a deposit has been received.</p>
-            <p>Any significant changes to the agreed scope after work has begun may result in additional charges, which will be discussed and agreed before proceeding.</p>
+            <p className="mb-2">All quotes are provided based on the information supplied by the Client at the time of enquiry. A quote is valid for 30 days from issue. Work begins only once both parties have agreed the scope in writing (email or WhatsApp is sufficient) and the first payment has been received.</p>
+            <p>Anything outside the agreed written scope will be given a separate written price and agreed before work on it begins.</p>
           </section>
 
           <section>
             <h2 className="font-geist font-bold text-lg text-slate-900 dark:text-white mb-3">3. Payment Terms</h2>
             <ul className="list-disc pl-5 space-y-2">
-              <li>A <strong>50% deposit</strong> is required before work commences.</li>
-              <li>The remaining <strong>50% is due upon project completion</strong>, before the final site is handed over or made live.</li>
-              <li>Payment is accepted via bank transfer. Details will be provided on invoice.</li>
-              <li>If payment is not received within 14 days of the final invoice, I reserve the right to suspend or remove the completed work until payment is made.</li>
+              <li>Payments are staged, with the exact amounts set out in the written quote: a <strong>first payment</strong> is required before work begins, and the <strong>final payment</strong> is due on final approval.</li>
+              <li>The Client has <strong>7 working days</strong> to review a preview link. If no changes are raised within that time, the preview counts as approved.</li>
+              <li>The final payment must clear before the site goes live on the Client's domain and before hosting and the domain move into the Client's own accounts.</li>
+              <li>Invoices are due within <strong>7 days</strong> of issue by bank transfer. Bank details are provided on the invoice.</li>
+              <li>If a stage payment is not made, work pauses until payment is received.</li>
+              <li>Payment plans are not offered for website builds.</li>
             </ul>
           </section>
 
@@ -78,7 +80,7 @@ export const TermsConditions: React.FC<TermsProps> = ({ onBack }) => {
           <section>
             <h2 className="font-geist font-bold text-lg text-slate-900 dark:text-white mb-3">8. Cancellation</h2>
             <ul className="list-disc pl-5 space-y-2">
-              <li>If the Client cancels after work has begun, the deposit is non refundable.</li>
+              <li>If the Client cancels after work has begun, the first payment is non refundable.</li>
               <li>If I am unable to complete the project for any reason, I will refund any payments made for work not yet delivered.</li>
             </ul>
           </section>
